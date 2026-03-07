@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 [![Facebook][facebook-shield]][facebook-url]
 [![Instagram][instagram-shield]][instagram-url]
 [![Twitter][twitter-shield]][twitter-url]
@@ -473,3 +474,6 @@ This project is licensed under the ISC License - see the [LICENSE](LICENSE) file
 
 [admin-panel-link]: https://admin-beach-resort.vercel.app
 [frontend-link]: https://mukul-beach-resort.vercel.app
+=======
+# student_registration_form
+>>>>>>> d7b0e2648d4c06f34d74d78aeb7c5aa5187de986
